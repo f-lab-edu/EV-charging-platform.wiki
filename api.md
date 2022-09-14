@@ -1,3 +1,5 @@
+이 문서에서는 API에 대해 간단한 설명만 작성하였으며 자세한 정보는 추후 작성 예정인 Swagger 문서를 확인해주세요.
+
 # Users 
 - 사용자 등록: `POST` `api/v1/users`
 - 사용자 조회: `GET` `api/v1/users/{id}`
