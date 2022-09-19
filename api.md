@@ -5,6 +5,7 @@
 - 사용자 조회: `GET` `api/v1/users/{id}`
 - 사용자 정보 수정: `PATCH` `api/v1/users/{id}`
 - 사용자 삭제: `DELETE` `api/v1/users/{id}`
+- 이메일 중복 체크: `GET` `api/v1/email/check`
 
 # Cards 
 - 카드 등록: `POST` `api/v1/cards`
